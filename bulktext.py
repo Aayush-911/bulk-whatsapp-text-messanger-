@@ -13,7 +13,7 @@ numbers = [
 ]
 
 # message to be sent 
-message = "Greetings! My name is Aayush Bhatti. I’m currently developing an automation system using Python, and this message is being delivered through my test prototype. " 
+message = "Greetings! My name is *************. I’m currently developing an automation system using Python, and this message is being delivered through my test prototype. " 
 "My goal is to understand how automated communication tools function and to experiment with message delivery workflows. " 
 "This message is only for testing purposes and does not require any action from your side. Thank you for helping me test the system."
 
@@ -32,3 +32,4 @@ for num in numbers:
 
     start_minute += 1  
     time.sleep(2)
+
